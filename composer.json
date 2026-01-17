@@ -1,0 +1,16 @@
+{
+    "name": "dell/projeto-crud",
+    "description": "description-test",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "sebastião rodrigo"
+        }
+    ],
+    "require": {}
+}
